@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Meridian — World News & Geopolitical Analysis</title>
+<meta name="description" content="Meridian delivers rigorous world news and geopolitical analysis from every longitude. Independent. Considered. Essential." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700;9..144,900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='28' fill='%230a1929'/%3E%3Cpath d='M32 4v56M4 32h56M10 18h44M10 46h44M14 10c10 8 26 8 36 0M14 54c10-8 26-8 36 0' stroke='%23c9a961' stroke-width='1.5' fill='none'/%3E%3C/svg%3E" />
+</head>
+<body>
+
+<!-- Top ribbon -->
+<div class="ribbon">
+  <div class="container ribbon-inner">
+    <span class="ribbon-item"><span class="dot live"></span>Live Briefing</span>
+    <span class="ribbon-item" id="clock-utc">UTC —</span>
+    <span class="ribbon-item hide-mobile" id="clock-tokyo">TYO —</span>
+    <span class="ribbon-item hide-mobile" id="clock-london">LON —</span>
+    <span class="ribbon-item hide-mobile" id="clock-newyork">NYC —</span>
+    <span class="ribbon-spacer"></span>
+    <span class="ribbon-item muted">Sunday, 19 April 2026</span>
+  </div>
+</div>
+
+<!-- Masthead -->
+<header class="masthead">
+  <div class="container masthead-inner">
+    <a href="#" class="wordmark" aria-label="Meridian home">
+      <svg class="wordmark-mark" viewBox="0 0 64 64" aria-hidden="true">
+        <circle cx="32" cy="32" r="29" class="mark-ring"/>
+        <path d="M32 3v58M3 32h58" class="mark-cross"/>
+        <ellipse cx="32" cy="32" rx="13" ry="29" class="mark-ellipse"/>
+        <ellipse cx="32" cy="32" rx="29" ry="13" class="mark-ellipse"/>
+        <circle cx="32" cy="32" r="2.5" class="mark-dot"/>
+      </svg>
+      <span class="wordmark-text">
+        <span class="wordmark-name">MERIDIAN</span>
+        <span class="wordmark-tag">World News · Geopolitical Analysis</span>
+      </span>
+    </a>
+
+    <nav class="primary-nav" aria-label="Primary">
+      <a href="#dispatches">Dispatches</a>
+      <a href="#analysis">Analysis</a>
+      <a href="#regions">Regions</a>
+      <a href="#longread">Long Reads</a>
+      <a href="#brief">The Brief</a>
+    </nav>
+
+    <div class="masthead-actions">
+      <button class="btn-ghost" aria-label="Search">Search</button>
+      <a href="#subscribe" class="btn-primary">Subscribe</a>
+    </div>
+
+    <button class="menu-toggle" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- Breaking strap -->
+<div class="strap">
+  <div class="container strap-inner">
+    <span class="strap-label">Breaking</span>
+    <div class="strap-track">
+      <span>Black Sea grain corridor talks resume in Ankara after 72-hour pause</span>
+      <span>Brazil and India sign rare-earth cooperation framework</span>
+      <span>ECB holds rates; signals deeper cuts into summer</span>
+      <span>Seoul unveils semiconductor sovereignty bill, to debate next week</span>
+      <span>IAEA inspectors granted access to Natanz enrichment site</span>
+    </div>
+  </div>
+</div>
+
+<main>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="container hero-grid">
+    <article class="hero-feature">
+      <div class="kicker">
+        <span class="kicker-tag">The Meridian Report</span>
+        <span class="kicker-sep">·</span>
+        <span class="kicker-region">Indo-Pacific</span>
+      </div>
+      <h1 class="hero-title">
+        The Silent Realignment: how mid-sized powers are rewriting the rules of the Pacific century
+      </h1>
+      <p class="hero-dek">
+        From Jakarta to Canberra, a new tier of states is hedging away from the Washington–Beijing binary — quietly building
+        the scaffolding of a multipolar order that neither capital asked for.
+      </p>
+      <div class="byline">
+        <div class="byline-avatar">AN</div>
+        <div class="byline-meta">
+          <strong>Ada Nwosu</strong>
+          <span>Senior Correspondent, Singapore · 14 min read</span>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 800 420" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <radialGradient id="glow" cx="50%" cy="50%" r="60%">
+              <stop offset="0%" stop-color="#c9a961" stop-opacity="0.25"/>
+              <stop offset="100%" stop-color="#0a1929" stop-opacity="0"/>
+            </radialGradient>
+            <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+              <path d="M40 0H0V40" fill="none" stroke="#1b3149" stroke-width="0.5"/>
+            </pattern>
+          </defs>
+          <rect width="800" height="420" fill="#0a1929"/>
+          <rect width="800" height="420" fill="url(#grid)"/>
+          <circle cx="400" cy="210" r="180" fill="url(#glow)"/>
+          <g stroke="#c9a961" stroke-width="1" fill="none" opacity="0.6">
+            <ellipse cx="400" cy="210" rx="180" ry="180"/>
+            <ellipse cx="400" cy="210" rx="180" ry="60"/>
+            <ellipse cx="400" cy="210" rx="180" ry="120"/>
+            <ellipse cx="400" cy="210" rx="60" ry="180"/>
+            <ellipse cx="400" cy="210" rx="120" ry="180"/>
+            <line x1="220" y1="210" x2="580" y2="210"/>
+            <line x1="400" y1="30" x2="400" y2="390"/>
+          </g>
+          <g fill="#c41e3a">
+            <circle cx="335" cy="240" r="4"/><circle cx="460" cy="170" r="4"/>
+            <circle cx="500" cy="250" r="4"/><circle cx="380" cy="160" r="4"/>
+            <circle cx="430" cy="280" r="4"/>
+          </g>
+          <g stroke="#c41e3a" stroke-width="0.8" fill="none" opacity="0.7">
+            <path d="M335 240 Q 400 140 460 170"/>
+            <path d="M460 170 Q 530 180 500 250"/>
+            <path d="M500 250 Q 450 290 430 280"/>
+            <path d="M380 160 Q 360 210 335 240"/>
+          </g>
+        </svg>
+      </div>
+    </article>
+
+    <aside class="hero-rail">
+      <h2 class="rail-title">Alongside</h2>
+      <ul class="rail-list">
+        <li>
+          <span class="rail-region">Europe</span>
+          <a href="#">Berlin's fiscal reset: the €500B question nobody in the Bundestag wants to answer</a>
+          <span class="rail-time">2h ago</span>
+        </li>
+        <li>
+          <span class="rail-region">Americas</span>
+          <a href="#">Mexico's lithium gambit tests the limits of resource nationalism</a>
+          <span class="rail-time">4h ago</span>
+        </li>
+        <li>
+          <span class="rail-region">Africa</span>
+          <a href="#">Why the Sahel's new security pact may already be obsolete</a>
+          <span class="rail-time">6h ago</span>
+        </li>
+        <li>
+          <span class="rail-region">MENA</span>
+          <a href="#">The Gulf's AI bet and the sovereignty it won't deliver</a>
+          <span class="rail-time">9h ago</span>
+        </li>
+      </ul>
+
+      <div class="rail-quote">
+        <span class="quote-mark">"</span>
+        <p>Geography is the permanent variable of power. We forget it at our peril.</p>
+        <cite>— Editor's note, Volume XII</cite>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- Dispatches -->
+<section id="dispatches" class="section">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="section-title"><span class="num">01</span> Today's Dispatches</h2>
+      <a href="#" class="section-link">All dispatches →</a>
+    </div>
+
+    <div class="cards">
+      <article class="card">
+        <div class="card-art art-1"></div>
+        <div class="card-body">
+          <span class="tag tag-red">Conflict</span>
+          <h3>Red Sea shipping insurance hits two-year high as Houthi strikes widen</h3>
+          <p>Underwriters at Lloyd's are now pricing in sustained disruption through Q3, with downstream effects landing in European supermarket aisles.</p>
+          <div class="card-meta"><span>Hassan El-Amin</span> · <span>Cairo</span> · <span>7 min</span></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-art art-2"></div>
+        <div class="card-body">
+          <span class="tag tag-gold">Economy</span>
+          <h3>The yen at 162: when currency weakness stops being a feature</h3>
+          <p>Tokyo's long experiment with a soft currency is running into a political ceiling. What the next MOF intervention actually means for Asian markets.</p>
+          <div class="card-meta"><span>Mei Takahashi</span> · <span>Tokyo</span> · <span>9 min</span></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-art art-3"></div>
+        <div class="card-body">
+          <span class="tag tag-teal">Technology</span>
+          <h3>Europe's chip-sovereignty plan survives contact with reality. Barely.</h3>
+          <p>The €43B Chips Act was supposed to yield 20% of global output by 2030. New data suggests closer to 11% — and falling.</p>
+          <div class="card-meta"><span>Ines Vaz</span> · <span>Brussels</span> · <span>11 min</span></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-art art-4"></div>
+        <div class="card-body">
+          <span class="tag tag-navy">Diplomacy</span>
+          <h3>Why the BRICS+ summit in Johannesburg is about payments, not politics</h3>
+          <p>Behind the communiqués is a serious technical project to route cross-border trade away from the dollar clearing system.</p>
+          <div class="card-meta"><span>Thando Mabaso</span> · <span>Johannesburg</span> · <span>8 min</span></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-art art-5"></div>
+        <div class="card-body">
+          <span class="tag tag-red">Security</span>
+          <h3>Taiwan's shadow fleet: the civilian ships quietly rehearsing a strait blockade</h3>
+          <p>A Meridian investigation into the commercial vessels that now form a core part of Taipei's grey-zone playbook.</p>
+          <div class="card-meta"><span>Lin Chen-Wei</span> · <span>Taipei</span> · <span>18 min</span></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-art art-6"></div>
+        <div class="card-body">
+          <span class="tag tag-gold">Energy</span>
+          <h3>Argentina's Vaca Muerta is finally delivering. The grid isn't ready.</h3>
+          <p>Patagonia's shale play is producing at record rates. The pipelines and ports to move it haven't caught up.</p>
+          <div class="card-meta"><span>Sofía Duarte</span> · <span>Buenos Aires</span> · <span>6 min</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Analysis strip -->
+<section id="analysis" class="section section-dark">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="section-title"><span class="num">02</span> Analysis</h2>
+      <a href="#" class="section-link">The analysis desk →</a>
+    </div>
+
+    <div class="analysis-grid">
+      <article class="analysis-lead">
+        <span class="kicker-tag alt">Essay</span>
+        <h3>The end of the rules-based order was not a rupture. It was a slow exit.</h3>
+        <p>For three decades, the post-1989 consensus held that markets would discipline states and states would discipline markets. Both assumptions are now spent — and the transition we are living through is not toward disorder, but toward a different order entirely.</p>
+        <div class="byline">
+          <div class="byline-avatar small">JR</div>
+          <div class="byline-meta">
+            <strong>Dr. Júlia Ribeiro</strong>
+            <span>Editor-at-Large · 22 min read</span>
+          </div>
+        </div>
+      </article>
+
+      <ul class="analysis-list">
+        <li>
+          <span class="list-num">01</span>
+          <div>
+            <h4>A field guide to sanctions that don't work — and the few that do</h4>
+            <span>by Noam Ben-David · 12 min</span>
+          </div>
+        </li>
+        <li>
+          <span class="list-num">02</span>
+          <div>
+            <h4>The quiet return of industrial policy, from Seoul to Stuttgart</h4>
+            <span>by Klara Weiss · 15 min</span>
+          </div>
+        </li>
+        <li>
+          <span class="list-num">03</span>
+          <div>
+            <h4>Climate finance is now a security question. The Pentagon noticed first.</h4>
+            <span>by Marcus Holloway · 10 min</span>
+          </div>
+        </li>
+        <li>
+          <span class="list-num">04</span>
+          <div>
+            <h4>Why every great power now needs a critical minerals minister</h4>
+            <span>by Priya Ranganathan · 9 min</span>
+          </div>
+        </li>
+        <li>
+          <span class="list-num">05</span>
+          <div>
+            <h4>The demographic cliff that will decide the 2030s</h4>
+            <span>by Chen Jiahao · 14 min</span>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Regions -->
+<section id="regions" class="section">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="section-title"><span class="num">03</span> By Region</h2>
+      <a href="#" class="section-link">Open the atlas →</a>
+    </div>
+
+    <div class="regions">
+      <a class="region" href="#">
+        <span class="region-code">AM</span>
+        <span class="region-name">Americas</span>
+        <span class="region-count">48 stories this week</span>
+      </a>
+      <a class="region" href="#">
+        <span class="region-code">EU</span>
+        <span class="region-name">Europe</span>
+        <span class="region-count">62 stories this week</span>
+      </a>
+      <a class="region" href="#">
+        <span class="region-code">ME</span>
+        <span class="region-name">Middle East</span>
+        <span class="region-count">41 stories this week</span>
+      </a>
+      <a class="region" href="#">
+        <span class="region-code">AF</span>
+        <span class="region-name">Africa</span>
+        <span class="region-count">33 stories this week</span>
+      </a>
+      <a class="region" href="#">
+        <span class="region-code">AP</span>
+        <span class="region-name">Asia-Pacific</span>
+        <span class="region-count">71 stories this week</span>
+      </a>
+      <a class="region" href="#">
+        <span class="region-code">SA</span>
+        <span class="region-name">South Asia</span>
+        <span class="region-count">29 stories this week</span>
+      </a>
+      <a class="region" href="#">
+        <span class="region-code">CA</span>
+        <span class="region-name">Central Asia</span>
+        <span class="region-count">17 stories this week</span>
+      </a>
+      <a class="region" href="#">
+        <span class="region-code">AQ</span>
+        <span class="region-name">Polar & Ocean</span>
+        <span class="region-count">11 stories this week</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Long read -->
+<section id="longread" class="section section-cream">
+  <div class="container longread">
+    <span class="kicker-tag">The Long Read · 9,200 words</span>
+    <h2 class="longread-title">
+      <em>After the Cable:</em> the undersea wars that will shape the next century
+    </h2>
+    <p class="longread-dek">
+      99 percent of intercontinental data moves along 550 cables on the seabed. Nobody owns them. Everybody needs them.
+      We spent six months with the people paid to protect — and probe — the world's most consequential infrastructure.
+    </p>
+    <div class="longread-meta">
+      <span>A four-part investigation by <strong>Meridian's Security Desk</strong></span>
+      <a href="#" class="btn-primary">Begin Part I</a>
+    </div>
+  </div>
+</section>
+
+<!-- Newsletter -->
+<section id="brief" class="section">
+  <div class="container brief">
+    <div class="brief-copy">
+      <span class="kicker-tag">Free · daily</span>
+      <h2>The Morning Meridian</h2>
+      <p>Six minutes. Five stories. One analyst's read on what the overnight wires missed.
+      Delivered to 180,000 professionals in 142 countries before their first coffee.</p>
+      <ul class="brief-bullets">
+        <li>Overnight dispatches from our bureaus</li>
+        <li>One chart that changes the picture</li>
+        <li>A senior editor's verdict on what matters</li>
+      </ul>
+    </div>
+    <form id="subscribe" class="brief-form" onsubmit="event.preventDefault(); this.querySelector('.brief-ok').hidden = false; this.querySelector('button').textContent='Subscribed';">
+      <label>
+        <span>Email address</span>
+        <input type="email" placeholder="you@yourdesk.com" required />
+      </label>
+      <label class="brief-role">
+        <span>Your work (optional)</span>
+        <select>
+          <option>Government / Policy</option>
+          <option>Finance / Investing</option>
+          <option>Media / Academia</option>
+          <option>Business / Strategy</option>
+          <option>Other</option>
+        </select>
+      </label>
+      <button type="submit" class="btn-primary">Subscribe free</button>
+      <p class="brief-ok" hidden>Welcome aboard. Your first Meridian arrives at 06:30 your local time.</p>
+      <p class="brief-fine">No spam. Unsubscribe anytime. We do not sell data — ever.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <svg class="wordmark-mark footer-mark" viewBox="0 0 64 64" aria-hidden="true">
+        <circle cx="32" cy="32" r="29" class="mark-ring"/>
+        <path d="M32 3v58M3 32h58" class="mark-cross"/>
+        <ellipse cx="32" cy="32" rx="13" ry="29" class="mark-ellipse"/>
+        <ellipse cx="32" cy="32" rx="29" ry="13" class="mark-ellipse"/>
+        <circle cx="32" cy="32" r="2.5" class="mark-dot"/>
+      </svg>
+      <p class="footer-name">MERIDIAN</p>
+      <p class="footer-tag">World news & geopolitical analysis from every longitude.</p>
+      <p class="footer-legal">© 2026 Meridian Media Company. An independent publication.</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Sections</h4>
+      <a href="#">Dispatches</a>
+      <a href="#">Analysis</a>
+      <a href="#">Long Reads</a>
+      <a href="#">Data Desk</a>
+      <a href="#">Opinion</a>
+    </div>
+    <div class="footer-col">
+      <h4>Regions</h4>
+      <a href="#">Americas</a>
+      <a href="#">Europe</a>
+      <a href="#">Asia-Pacific</a>
+      <a href="#">Middle East</a>
+      <a href="#">Africa</a>
+    </div>
+    <div class="footer-col">
+      <h4>The Paper</h4>
+      <a href="#">About Meridian</a>
+      <a href="#">Editorial standards</a>
+      <a href="#">Bureaus</a>
+      <a href="#">Careers</a>
+      <a href="#">Contact</a>
+    </div>
+    <div class="footer-col">
+      <h4>Subscribe</h4>
+      <a href="#">The Morning Meridian</a>
+      <a href="#">Digital</a>
+      <a href="#">Print quarterly</a>
+      <a href="#">Institutional</a>
+      <a href="#">Corporate</a>
+    </div>
+  </div>
+  <div class="container footer-fine">
+    <span>Privacy · Terms · Accessibility · Cookies</span>
+    <span class="footer-coord">51.4779° N &nbsp;·&nbsp; 0.0015° W &nbsp;·&nbsp; Royal Observatory</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
